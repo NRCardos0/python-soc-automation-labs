@@ -1,0 +1,55 @@
+[
+  {
+    "ip": "8.8.8.8",
+    "enriched": true,
+    "country": "United States",
+    "countryCode": "US",
+    "city": "Mountain View",
+    "isp": "Google LLC",
+    "org": "Google Public DNS",
+    "lat": 37.4056,
+    "lon": -122.0775
+  },
+  {
+    "ip": "1.1.1.1",
+    "enriched": true,
+    "country": "Australia",
+    "countryCode": "AU",
+    "city": "Sydney",
+    "isp": "Cloudflare, Inc.",
+    "org": "APNIC and Cloudflare DNS Resolver project",
+    "lat": -33.8688,
+    "lon": 151.2093
+  },
+  {
+    "ip": "45.33.32.156",
+    "enriched": false,
+    "reason": "lookup_failed"
+  },
+  {
+    "ip": "192.168.1.10",
+    "enriched": false,
+    "reason": "private"
+  },
+  {
+    "ip": "10.0.0.5",
+    "enriched": false,
+    "reason": "private"
+  },
+  {
+    "ip": "not-an-ip",
+    "enriched": false,
+    "reason": "malformed"
+  },
+  {
+    "ip": "9.9.9.9",
+    "enriched": true,
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "city": "Zurich",
+    "isp": "Quad9 Foundation",
+    "org": "Quad9 DNS",
+    "lat": 47.3769,
+    "lon": 8.5417
+  }
+]

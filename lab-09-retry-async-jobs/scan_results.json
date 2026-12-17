@@ -1,0 +1,92 @@
+{
+    "generated_at": "2026-12-17T01:30:50Z",
+    "summary": {
+        "done": 7,
+        "error": 1,
+        "clean": 4,
+        "suspicious": 2,
+        "malicious": 1
+    },
+    "hosts": [
+        {
+            "host": "ws-01",
+            "status": "done",
+            "verdict": "clean",
+            "open_ports": [],
+            "job_id": "scan-77f72a",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws-02",
+            "status": "done",
+            "verdict": "clean",
+            "open_ports": [],
+            "job_id": "scan-2c1327",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws-03",
+            "status": "done",
+            "verdict": "suspicious",
+            "open_ports": [
+                3389
+            ],
+            "job_id": "scan-b7e49f",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws-04",
+            "status": "done",
+            "verdict": "malicious",
+            "open_ports": [
+                445,
+                3389,
+                4444
+            ],
+            "job_id": "scan-5ba8a1",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws-05",
+            "status": "done",
+            "verdict": "clean",
+            "open_ports": [],
+            "job_id": "scan-f8a0cf",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws-06",
+            "status": "done",
+            "verdict": "suspicious",
+            "open_ports": [
+                3389
+            ],
+            "job_id": "scan-b22023",
+            "submits": 1,
+            "error": null
+        },
+        {
+            "host": "ws 07!",
+            "status": "error",
+            "verdict": null,
+            "open_ports": null,
+            "job_id": null,
+            "submits": null,
+            "error": "POST /scans -> 400 {\"error\":\"invalid_host\",\"message\":\"host must look like ws-01 (letters, a dash, two digits)\"}"
+        },
+        {
+            "host": "ws-08",
+            "status": "done",
+            "verdict": "clean",
+            "open_ports": [],
+            "job_id": "scan-8f64c4",
+            "submits": 1,
+            "error": null
+        }
+    ]
+}

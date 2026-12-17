@@ -1,0 +1,10 @@
+name,port,days_left,verified,reason,severity
+bastion-fw,8441,365,yes,,ok
+vpn-gw,8442,21,yes,,medium
+siem-collector,8443,730,no,self-signed certificate,high
+legacy-proxy,8444,-45,no,certificate has expired,critical
+mail-relay,8445,300,no,"Hostname mismatch, certificate is not valid for 'localhost'.",high
+backup-nas,8446,3450,no,unable to get local issuer certificate,high
+wiki,8447,9,yes,,medium
+pki-portal,8448,355,no,unable to get local issuer certificate,high
+old-printer,8459,,,[Errno 111] Connection refused,unreachable

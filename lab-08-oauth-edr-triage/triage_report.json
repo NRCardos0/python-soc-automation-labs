@@ -1,0 +1,395 @@
+{
+  "generated_at": "2026-12-17T01:30:08Z",
+  "total": 64,
+  "by_status": {
+    "in_progress": 27,
+    "false_positive": 37
+  },
+  "token_requests": 2,
+  "detections": [
+    {
+      "id": "ldt:0001",
+      "hostname": "fin-ws-10",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0002",
+      "hostname": "fin-ws-06",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0003",
+      "hostname": "fin-ws-05",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0005",
+      "hostname": "srv-web-02",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0006",
+      "hostname": "hr-lt-05",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0007",
+      "hostname": "srv-db-01",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0009",
+      "hostname": "hr-lt-01",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0010",
+      "hostname": "hr-lt-04",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0011",
+      "hostname": "srv-db-01",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0013",
+      "hostname": "fin-ws-10",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0014",
+      "hostname": "hr-lt-02",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0015",
+      "hostname": "fin-ws-03",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0016",
+      "hostname": "fin-ws-12",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0017",
+      "hostname": "hr-lt-05",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0019",
+      "hostname": "dc-01",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0021",
+      "hostname": "fin-ws-10",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0022",
+      "hostname": "hr-lt-06",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0023",
+      "hostname": "fin-ws-08",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0024",
+      "hostname": "srv-db-02",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0025",
+      "hostname": "hr-lt-04",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0026",
+      "hostname": "hr-lt-02",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0027",
+      "hostname": "hr-lt-05",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0029",
+      "hostname": "fin-ws-12",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0030",
+      "hostname": "hr-lt-06",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0031",
+      "hostname": "hr-lt-04",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0032",
+      "hostname": "hr-lt-02",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0033",
+      "hostname": "fin-ws-09",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0034",
+      "hostname": "srv-web-02",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0035",
+      "hostname": "hr-lt-04",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0037",
+      "hostname": "hr-lt-03",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0039",
+      "hostname": "fin-ws-06",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0040",
+      "hostname": "fin-ws-12",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0041",
+      "hostname": "fin-ws-02",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0042",
+      "hostname": "srv-db-03",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0043",
+      "hostname": "fin-ws-12",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0045",
+      "hostname": "dc-01",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0046",
+      "hostname": "hr-lt-02",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0047",
+      "hostname": "fin-ws-08",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0049",
+      "hostname": "srv-web-01",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0050",
+      "hostname": "hr-lt-03",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0051",
+      "hostname": "dc-01",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0053",
+      "hostname": "fin-ws-11",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0054",
+      "hostname": "fin-ws-04",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0055",
+      "hostname": "srv-db-02",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0056",
+      "hostname": "fin-ws-04",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0057",
+      "hostname": "hr-lt-01",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0059",
+      "hostname": "fin-ws-09",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0061",
+      "hostname": "fin-ws-10",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0062",
+      "hostname": "srv-db-03",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0063",
+      "hostname": "fin-ws-03",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0064",
+      "hostname": "fin-ws-03",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0065",
+      "hostname": "srv-db-03",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0066",
+      "hostname": "srv-db-01",
+      "severity": "medium",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0067",
+      "hostname": "fin-ws-07",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0069",
+      "hostname": "hr-lt-04",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0070",
+      "hostname": "srv-web-02",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0071",
+      "hostname": "hr-lt-04",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0072",
+      "hostname": "fin-ws-10",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0073",
+      "hostname": "srv-db-02",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0074",
+      "hostname": "fin-ws-06",
+      "severity": "high",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0075",
+      "hostname": "srv-db-03",
+      "severity": "low",
+      "status": "false_positive"
+    },
+    {
+      "id": "ldt:0077",
+      "hostname": "fin-ws-04",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0079",
+      "hostname": "hr-lt-03",
+      "severity": "critical",
+      "status": "in_progress"
+    },
+    {
+      "id": "ldt:0080",
+      "hostname": "fin-ws-06",
+      "severity": "medium",
+      "status": "false_positive"
+    }
+  ]
+}

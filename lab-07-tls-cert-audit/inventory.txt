@@ -1,0 +1,10 @@
+# name  host:port
+bastion-fw      localhost:8441
+vpn-gw          localhost:8442
+siem-collector  localhost:8443
+legacy-proxy    localhost:8444
+mail-relay      localhost:8445
+backup-nas      localhost:8446
+wiki            localhost:8447
+pki-portal      localhost:8448
+old-printer     localhost:8459

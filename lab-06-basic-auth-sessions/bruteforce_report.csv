@@ -1,0 +1,4 @@
+src_ip,failures,distinct_users,top_user,services,first_seen,last_seen,success_after_failures,success_users,intel_known_bad,intel_tags
+203.0.113.45,60,30,a.costa,vpn,2026-10-20T02:10:00Z,2026-10-20T02:41:27Z,no,,yes,password-spray;vpn
+198.51.100.23,48,2,admin,ssh,2026-10-20T03:00:00Z,2026-10-20T03:05:07Z,yes,admin,yes,ssh-bruteforce
+192.0.2.77,22,2,j.silva,owa,2026-10-20T14:02:00Z,2026-10-20T14:37:20Z,no,,unknown,
